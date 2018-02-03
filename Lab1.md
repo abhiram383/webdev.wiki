@@ -16,7 +16,7 @@ Technologies:
 We used bootstrap, HTML CSS and Java script 
 
 
-Course List: 
+# Course List: 
 This page consists of list of courses that are available. We used bootstrap HTML and CSS to create this page. 
 
 Left side of the page we can see the picture of courses. which occupies 3 columns out of 12 columns in bootstrap. we can see the link for reviews page which redirects to reviews given by students to this course. 
@@ -28,6 +28,7 @@ Table which consist of lecturer name, class timings, location and credit hours. 
 
 ![](https://github.com/abhiram383/webdev/tree/master/LAB1/Documentation/index%20page)
 
+
 ![](https://github.com/abhiram383/webdev/blob/master/LAB1/Documentation/course%20list/Screen%20Shot%202018-02-02%20at%203.55.05%20PM.png)
 
 
@@ -35,6 +36,8 @@ Table which consist of lecturer name, class timings, location and credit hours. 
 
 # Reviews
 ![](https://github.com/abhiram383/webdev/blob/master/LAB1/Documentation/course%20registration/Screen%20Shot%202018-02-02%20at%204.10.56%20PM.png)
+
+# Registration Page
 
 ![](https://github.com/abhiram383/webdev/blob/master/LAB1/Documentation/course%20registration/Screen%20Shot%202018-02-02%20at%203.57.11%20PM.png)
 
