@@ -9,6 +9,8 @@ We can go to registration page to see the status of registration and also the nu
 
 Landing page : 
 
+![](https://github.com/abhiram383/webdev/blob/master/LAB1/Documentation/index%20page/Screen%20Shot%202018-02-02%20at%204.18.19%20PM.png)
+
 All the pages are responsive 
 Technologies: 
 We used bootstrap, HTML CSS and Java script 
@@ -22,7 +24,6 @@ Left side of the page we can see the picture of courses. which occupies 3 column
 On the right side of container, we can see the Course name, Course Description, 
 Table which consist of lecturer name, class timings, location and credit hours. We can also find links to MOOC courses and list of pre-requisite courses. If you link of the picture of Course you will be redirected to registration page
 
-![](https://github.com/abhiram383/webdev/blob/master/LAB1/Documentation/index%20page/Screen%20Shot%202018-02-02%20at%204.18.19%20PM.png)
 
 
 ![](https://github.com/abhiram383/webdev/tree/master/LAB1/Documentation/index%20page)
@@ -32,9 +33,10 @@ Table which consist of lecturer name, class timings, location and credit hours. 
 
 ![](https://github.com/abhiram383/webdev/blob/master/LAB1/Documentation/course%20list/Screen%20Shot%202018-02-02%20at%203.55.14%20PM.png)
 
+# Reviews
+![](https://github.com/abhiram383/webdev/blob/master/LAB1/Documentation/course%20registration/Screen%20Shot%202018-02-02%20at%204.10.56%20PM.png)
+
 ![](https://github.com/abhiram383/webdev/blob/master/LAB1/Documentation/course%20registration/Screen%20Shot%202018-02-02%20at%203.57.11%20PM.png)
 
 ![](https://github.com/abhiram383/webdev/blob/master/LAB1/Documentation/course%20registration/Screen%20Shot%202018-02-02%20at%203.57.14%20PM.png)
  
-# Reviews
-![](https://github.com/abhiram383/webdev/blob/master/LAB1/Documentation/course%20registration/Screen%20Shot%202018-02-02%20at%204.10.56%20PM.png)
