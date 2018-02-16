@@ -16,15 +16,17 @@ This is the home page:
 # Home page 
 ![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/newsapp%20api/Screen%20Shot%202018-02-16%20at%2012.31.29%20PM.png)
 
-select any source 
+Select any source 
 ![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/newsapp%20api/Screen%20Shot%202018-02-16%20at%2012.31.41%20PM.png)
 
 
 # Head lines 
 ![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/newsapp%20api/Screen%20Shot%202018-02-16%20at%2012.37.48%20PM.png)
 
+## we can also search for specific topic 
 ![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/newsapp%20api/Screen%20Shot%202018-02-16%20at%2012.32.54%20PM.png)
 
+## we gave a new source and topic
 ![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/newsapp%20api/Screen%20Shot%202018-02-16%20at%2012.34.14%20PM.png)
 ![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/newsapp%20api/Screen%20Shot%202018-02-16%20at%2012.34.39%20PM.png)
 
@@ -32,7 +34,7 @@ select any source
 
 
 
-# tic toc toe 
+# Tic Toc Toe 
 
 ![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/tic/Screen%20Shot%202018-02-16%20at%2012.57.24%20PM.png)
 
