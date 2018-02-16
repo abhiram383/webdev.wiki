@@ -1,1 +1,23 @@
-lab2
+# News app :
+
+We implemented news app API using java script.
+We created our API key and we can give variety of request. firstly, we can make a request using API key for headlines of BBC news or any other news. we can also give custom request about the topic we want to search news about.
+
+
+## Login page:
+This is the home page:
+
+![login](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/newsapp%20api/Screen%20Shot%202018-02-16%20at%2012.30.39%20PM.png)
+
+## Registration page : 
+![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/newsapp%20api/Screen%20Shot%202018-02-16%20at%2012.31.06%20PM.png)
+
+
+# Home page 
+![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/newsapp%20api/Screen%20Shot%202018-02-16%20at%2012.31.29%20PM.png)
+
+select any source 
+![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/newsapp%20api/Screen%20Shot%202018-02-16%20at%2012.31.41%20PM.png)
+
+![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/newsapp%20api/Screen%20Shot%202018-02-16%20at%2012.37.48%20PM.png)
+
