@@ -21,3 +21,23 @@ select any source
 
 ![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/newsapp%20api/Screen%20Shot%202018-02-16%20at%2012.37.48%20PM.png)
 
+![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/newsapp%20api/Screen%20Shot%202018-02-16%20at%2012.32.54%20PM.png)
+
+![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/newsapp%20api/Screen%20Shot%202018-02-16%20at%2012.34.14%20PM.png)
+![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/newsapp%20api/Screen%20Shot%202018-02-16%20at%2012.34.39%20PM.png)
+
+![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/newsapp%20api/Screen%20Shot%202018-02-16%20at%2012.35.26%20PM.png)
+
+
+
+# tic toc toe 
+
+![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/tic/Screen%20Shot%202018-02-16%20at%2012.57.24%20PM.png)
+
+![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/tic/Screen%20Shot%202018-02-16%20at%2012.59.18%20PM.png)
+
+![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/tic/Screen%20Shot%202018-02-16%20at%201.00.21%20PM.png)
+
+![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/tic/Screen%20Shot%202018-02-16%20at%201.00.33%20PM.png)
+
+![](https://github.com/abhiram383/webdev/blob/master/lab%202/Documentation/tic/Screen%20Shot%202018-02-16%20at%201.01.37%20PM.png)
