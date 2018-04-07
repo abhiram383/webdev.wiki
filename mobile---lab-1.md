@@ -26,10 +26,14 @@ sign in page :
 
 If we choose to select to login using fb then you are asked to login in to your fb account
 
+![](https://github.com/abhiram383/webdev/blob/master/Lab1%20-%20MobileApp%20/Documentation/screenshots/screenshot-1523034521411.jpeg)
+
+
+
 ![](https://github.com/abhiram383/webdev/blob/master/Lab1%20-%20MobileApp%20/Documentation/screenshots/screenshot-1523034521410.jpeg)
 
 
-![](https://github.com/abhiram383/webdev/blob/master/Lab1%20-%20MobileApp%20/Documentation/screenshots/screenshot-1523034521411.jpeg)
+
 
 
 
