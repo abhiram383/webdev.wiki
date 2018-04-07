@@ -7,13 +7,13 @@ We are asked to develop an android mobile application using android studio .
 
 Our applications consist of a landing page welcome page with two buttons. Sign in and signup. 
 
-pic
+![](https://github.com/abhiram383/webdev/blob/master/Lab1%20-%20MobileApp%20/Documentation/screenshots/screenshot-1523055274802.jpg)
 
 
 
 On selecting signup button we are redirected to registration page.
 
-pic
+![](https://github.com/abhiram383/webdev/blob/master/Lab1%20-%20MobileApp%20/Documentation/screenshots/screenshot-1523055362819.jpg)
 
 sign in page :
 ![](https://github.com/abhiram383/webdev/blob/master/Lab1%20-%20MobileApp%20/Documentation/screenshots/screenshot-1523034421936.jpg)
