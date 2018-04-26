@@ -29,6 +29,10 @@ I have modified given code  add new functionality which has lap method . we can 
 ### We used mobile vision api . we can find find faces in photos and videos
 
 
+![](https://github.com/abhiram383/webdev/blob/master/Mobile%20lab2%20/documentation/face1.png)
+
+
+
 
 
 
