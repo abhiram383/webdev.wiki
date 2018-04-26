@@ -13,6 +13,16 @@ Step detector with the help of  accelerometer sensor and filter class filter the
 
 I have modified given code  add new functionality which has lap method . we can add up to five methods , and each time we press lap button we get a new lap . and we can calculate steps taken.
 
+![](https://github.com/abhiram383/webdev/blob/master/Mobile%20lab2%20/documentation/1.png)
+
+![](https://github.com/abhiram383/webdev/blob/master/Mobile%20lab2%20/documentation/2.png)
+
+![](https://github.com/abhiram383/webdev/blob/master/Mobile%20lab2%20/documentation/3.png)
+
+![](https://github.com/abhiram383/webdev/blob/master/Mobile%20lab2%20/documentation/4.png)
+
+![](https://github.com/abhiram383/webdev/blob/master/Mobile%20lab2%20/documentation/5.png)
+
 
 # Face detection
 ### Our application can detect facial features and smile .
