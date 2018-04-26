@@ -32,6 +32,10 @@ I have modified given code  add new functionality which has lap method . we can 
 ![](https://github.com/abhiram383/webdev/blob/master/Mobile%20lab2%20/documentation/face1.png)
 
 
+![](https://github.com/abhiram383/webdev/blob/master/Mobile%20lab2%20/documentation/face2.png)
+
+![](https://github.com/abhiram383/webdev/blob/master/Mobile%20lab2%20/documentation/face3.png)
+
 
 
 
