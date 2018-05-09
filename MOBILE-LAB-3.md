@@ -55,9 +55,11 @@ CODE :
 
 # TEXT TO SPEECH : 
 
-![](https://github.com/abhiram383/webdev/blob/master/Mobile%20lab3/Documentation/9%20(TTS%20screen%201).png)
+![](https://github.com/abhiram383/webdev/blob/master/Mobile%20lab3/Documentation/TTS%201.PNG)
 
 ![](https://github.com/abhiram383/webdev/blob/master/Mobile%20lab3/Documentation/9%20(TTS%20screen%201).png)
+
+
 
 ![](https://github.com/abhiram383/webdev/blob/master/Mobile%20lab3/Documentation/10%20(TTS%20screen%202).png)
 
